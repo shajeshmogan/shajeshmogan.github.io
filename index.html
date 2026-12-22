@@ -135,9 +135,9 @@
           <article id="project-library" tabindex="-1" class="project-card reveal">
             <div class="project-info">
               <div class="project-info-main">
-                <span class="micro-label">SINGAPORE POLYTECHNIC / TEAM PROJECT</span>
+                <span class="micro-label">SINGAPORE POLYTECHNIC / COURSEWORK</span>
                 <h3>Green Grass Library Data Warehouse<span class="name-accent">.</span></h3>
-                <p>I cleaned and validated the library's operational data before our team loaded completed loans into a MySQL warehouse. We used SQL to analyse borrowing trends, demand per book copy, and overdue returns.</p>
+                <p>I cleaned and validated the library's operational data, loaded completed loans into a MySQL warehouse, and used SQL to analyse borrowing trends, demand per book copy, and overdue returns.</p>
                 <div class="project-chips"><span>MySQL</span><span>Data Quality</span><span>Star Schema</span></div>
               </div>
             </div>
@@ -146,9 +146,9 @@
           <article id="project-sorting" tabindex="-1" class="project-card reveal">
             <div class="project-info">
               <div class="project-info-main">
-                <span class="micro-label">SINGAPORE POLYTECHNIC / TEAM PROJECT</span>
+                <span class="micro-label">SINGAPORE POLYTECHNIC / COURSEWORK</span>
                 <h3>Sorting Algorithms and Memory Trade-offs<span class="name-accent">.</span></h3>
-                <p>We benchmarked Bubble, Merge, Quick, and Heap Sort in Python. I analysed their memory use and recommended Heap Sort for a simulated data logger with a 512 KiB memory limit.</p>
+                <p>A benchmark of Bubble, Merge, Quick, and Heap Sort in Python. I analysed their memory use and recommended Heap Sort for a simulated data logger with a 512 KiB memory limit.</p>
                 <div class="project-chips"><span>Python</span><span>Algorithms</span><span>Benchmarking</span></div>
               </div>
             </div>
@@ -211,16 +211,16 @@
       <div class="case-header"><span>DATA ENGINEERING</span><button type="button" class="dialog-close" data-close-dialog>Close</button></div>
       <div class="case-body">
         <h2 id="library-title">Green Grass Library Data Warehouse</h2>
-        <p class="case-lead">Our team built a MySQL data warehouse to analyse completed library loans.</p>
+        <p class="case-lead">A MySQL data warehouse built to analyse completed library loans.</p>
         <div class="case-columns">
-          <div><h3>My contribution</h3><p>I standardised dates and status values, corrected a membership tier reference, kept 43 missing occupations as NULL, and removed one loan row whose staff, book copy, and dates could not be recovered. After loading 12,344 operational loans, I checked for invalid references and due dates. All four checks returned zero exceptions.</p></div>
-          <div><h3>Warehouse and analysis</h3><p>Our star schema stored one row per completed loan of a physical copy, with member, staff, book, and time dimensions. The team wrote eight SQL analyses. One found that nearly 70% of completed loans started on weekends. Another compared loans per copy across genres to account for collection size.</p></div>
+          <div><h3>Data cleaning</h3><p>I standardised dates and status values, corrected a membership tier reference, kept 43 missing occupations as NULL, and removed one loan row whose staff, book copy, and dates could not be recovered. After loading 12,344 operational loans, I checked for invalid references and due dates. All four checks returned zero exceptions.</p></div>
+          <div><h3>Warehouse and analysis</h3><p>The star schema stored one row per completed loan of a physical copy, with member, staff, book, and time dimensions. I wrote eight SQL analyses. One found that nearly 70% of completed loans started on weekends. Another compared loans per copy across genres to account for collection size.</p></div>
         </div>
       </div>
     </div>
   </dialog>
   <dialog id="case-ripplefix" class="case-dialog" aria-labelledby="ripple-title">
-    <div class="case-shell"><div class="case-header"><span>PROJECT BRIEF / 001</span><button type="button" class="dialog-close" data-close-dialog aria-label="Close RippleFix case study">✕ CLOSE</button></div><div class="case-body"><span class="micro-label">AI WORKFLOWS / AI-GNITION 2026</span><h2 id="ripple-title">RippleFix<span class="period">.</span></h2><p class="case-lead">RippleFix explores how to restore a disrupted timetable using validated room constraints, explainable recommendations, and explicit human approval.</p><div class="case-columns"><div><h3>The challenge</h3><p>A replacement must meet capacity and equipment requirements, avoid timetable conflicts, and respect unavailable rooms.</p></div><div><h3>Technical approach</h3><p>Deterministic scoring and cascading recovery underpin an agent-assisted prototype. The team designed read-only investigation tools, review gates, and safeguarded Calendar/Gmail adapters; live LLM/provider execution remains unverified.</p></div></div><div class="case-walkthrough"><span class="micro-label">WORKFLOW EXPLAINER · ILLUSTRATIVE</span><div class="walk-steps" role="group" aria-label="RippleFix workflow steps"><button type="button" class="walk-step is-active" data-flow-step="0" aria-pressed="true">01 <span>INCIDENT</span></button><button type="button" class="walk-step" data-flow-step="1" aria-pressed="false">02 <span>ANALYSE</span></button><button type="button" class="walk-step" data-flow-step="2" aria-pressed="false">03 <span>EXPLAIN</span></button><button type="button" class="walk-step" data-flow-step="3" aria-pressed="false">04 <span>APPROVE</span></button></div><div class="walk-output" aria-live="polite"><span id="flow-label" class="micro-label">STEP 01 / INCIDENT</span><p id="flow-description">A room becomes unavailable. The system identifies affected bookings and begins recovery analysis.</p></div></div><div class="simulator" id="ripple-simulator">
+    <div class="case-shell"><div class="case-header"><span>PROJECT BRIEF / 001</span><button type="button" class="dialog-close" data-close-dialog aria-label="Close RippleFix case study">✕ CLOSE</button></div><div class="case-body"><span class="micro-label">AI WORKFLOWS / AI-GNITION 2026</span><h2 id="ripple-title">RippleFix<span class="period">.</span></h2><p class="case-lead">RippleFix explores how to restore a disrupted timetable using validated room constraints, explainable recommendations, and explicit human approval.</p><div class="case-columns"><div><h3>The challenge</h3><p>A replacement must meet capacity and equipment requirements, avoid timetable conflicts, and respect unavailable rooms.</p></div><div><h3>Technical approach</h3><p>Deterministic scoring and cascading recovery underpin an agent-assisted prototype. The team designed read-only investigation tools, review gates, and safeguarded Calendar/Gmail adapters. The LLM agent ran live during the hackathon presentation.</p></div></div><div class="case-walkthrough"><span class="micro-label">WORKFLOW EXPLAINER · ILLUSTRATIVE</span><div class="walk-steps" role="group" aria-label="RippleFix workflow steps"><button type="button" class="walk-step is-active" data-flow-step="0" aria-pressed="true">01 <span>INCIDENT</span></button><button type="button" class="walk-step" data-flow-step="1" aria-pressed="false">02 <span>ANALYSE</span></button><button type="button" class="walk-step" data-flow-step="2" aria-pressed="false">03 <span>EXPLAIN</span></button><button type="button" class="walk-step" data-flow-step="3" aria-pressed="false">04 <span>APPROVE</span></button></div><div class="walk-output" aria-live="polite"><span id="flow-label" class="micro-label">STEP 01 / INCIDENT</span><p id="flow-description">A room becomes unavailable. The system identifies affected bookings and begins recovery analysis.</p></div></div><div class="simulator" id="ripple-simulator">
           <div class="simulator-head"><div><span class="micro-label">ROOM RECOVERY · SIMULATED</span><h3>Room recovery example</h3></div><span class="simulator-status" id="sim-status">STANDBY</span></div>
           <p class="sim-helper">This demonstration uses fictional rooms and bookings. All actions remain in your browser; no calendar events are modified.</p>
           <div class="sim-room-grid" role="group" aria-label="Example room statuses">

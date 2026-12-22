@@ -9,7 +9,7 @@ I study Applied AI & Analytics at Singapore Polytechnic. This portfolio covers m
 - **RippleFix** is an AI-GNITION 2026 team project that explores how to recover from room booking disruptions. It evaluates alternatives against scheduling and capacity constraints, explains its recommendations, and requires human approval before changes.
 - **[Handwriting and Sentiment Classification](https://github.com/shajeshmogan/handwriting-and-sentiment-classification)** compares CNNs on EMNIST letters and recurrent models on English and Malay pizza reviews.
 - **[Image Generation and Reinforcement Learning](https://github.com/shajeshmogan/image-generation-and-reinforcement-learning)** covers CIFAR-10 image generation, DQN control of Gymnasium Pendulum, and a matched comparison with Double DQN.
-- **Green Grass Library Data Warehouse** is a team project that used MySQL to analyse completed loans. I cleaned and validated the source data before it was loaded into the warehouse.
+- **Green Grass Library Data Warehouse** uses MySQL to analyse completed loans. I cleaned and validated the source data, then loaded it into a star-schema warehouse.
 - **[Sorting Algorithms and Memory Trade-offs](projects/sorting-algorithms.md)** compares four Python sorting implementations. I analysed auxiliary memory and recommended an algorithm for a simulated data logger.
 - **[Ascension Forge Arena](projects/ascension-forge-arena.md)** is full-stack coursework for a gamified wellness site, using Node.js, Express.js, MySQL and a JavaScript frontend, with MVC-style organisation, REST APIs and JWT-based authentication.
 
