@@ -132,16 +132,41 @@
             </div>
             <a class="project-text-action" href="https://github.com/shajeshmogan/image-generation-and-reinforcement-learning" target="_blank" rel="noopener noreferrer">VIEW NOTEBOOKS ON GITHUB <span aria-hidden="true">↗</span></a>
           </article>
+          <article id="project-ml" tabindex="-1" class="project-card reveal">
+            <div class="project-info">
+              <div class="project-info-main">
+                <span class="micro-label">SINGAPORE POLYTECHNIC / COURSEWORK</span>
+                <h3>Machine Learning and Forecasting<span class="name-accent">.</span></h3>
+                <p>Four projects covering classification, regression, clustering and forecasting. A Random Forest caught 154 of 203 faulty machines with 8 false alarms, and electricity use was forecast with a 2.6% average error.</p>
+                <img class="project-proof" src="./assets/proof/electricity-forecast.png" alt="Actual and predicted electricity consumption on the test period" loading="lazy" />
+                <div class="project-chips"><span>scikit-learn</span><span>Optuna</span><span>statsmodels</span></div>
+              </div>
+            </div>
+            <a class="project-text-action" href="https://github.com/shajeshmogan/machine-learning-and-forecasting" target="_blank" rel="noopener noreferrer">VIEW CODE ON GITHUB <span aria-hidden="true">↗</span></a>
+          </article>
           <article id="project-library" tabindex="-1" class="project-card reveal">
             <div class="project-info">
               <div class="project-info-main">
                 <span class="micro-label">SINGAPORE POLYTECHNIC / COURSEWORK</span>
                 <h3>Green Grass Library Data Warehouse<span class="name-accent">.</span></h3>
                 <p>I cleaned and validated the library's operational data, loaded completed loans into a MySQL warehouse, and used SQL to analyse borrowing trends, demand per book copy, and overdue returns.</p>
+                <img class="project-proof" src="./assets/proof/library-borrowing.png" alt="Completed loans by day of the week and overdue rate by genre" loading="lazy" />
                 <div class="project-chips"><span>MySQL</span><span>Data Quality</span><span>Star Schema</span></div>
               </div>
             </div>
             <button class="project-text-action" type="button" data-open-dialog="case-library">READ CASE STUDY <span aria-hidden="true">&#8599;</span></button>
+          </article>
+          <article id="project-graduate" tabindex="-1" class="project-card reveal">
+            <div class="project-info">
+              <div class="project-info-main">
+                <span class="micro-label">SINGAPORE POLYTECHNIC / COURSEWORK</span>
+                <h3>Graduate Employment Analysis<span class="name-accent">.</span></h3>
+                <p>An analysis of graduate pay and the Singapore job market. The median graduate salary rose from $3,100 in 2013 to about $4,038 in 2022. A UiPath workflow runs the analysis and builds the report.</p>
+                <img class="project-proof" src="./assets/proof/graduate-salary.png" alt="Median graduate salary and employment rate by year" loading="lazy" />
+                <div class="project-chips"><span>pandas</span><span>Seaborn</span><span>UiPath</span></div>
+              </div>
+            </div>
+            <a class="project-text-action" href="https://github.com/shajeshmogan/graduate-employment-analysis" target="_blank" rel="noopener noreferrer">VIEW CODE ON GITHUB <span aria-hidden="true">↗</span></a>
           </article>
           <article id="project-sorting" tabindex="-1" class="project-card reveal">
             <div class="project-info">
@@ -214,7 +239,7 @@
         <p class="case-lead">A MySQL data warehouse built to analyse completed library loans.</p>
         <div class="case-columns">
           <div><h3>Data cleaning</h3><p>I standardised dates and status values, corrected a membership tier reference, kept 43 missing occupations as NULL, and removed one loan row whose staff, book copy, and dates could not be recovered. After loading 12,344 operational loans, I checked for invalid references and due dates. All four checks returned zero exceptions.</p></div>
-          <div><h3>Warehouse and analysis</h3><p>The star schema stored one row per completed loan of a physical copy, with member, staff, book, and time dimensions. I wrote eight SQL analyses. One found that nearly 70% of completed loans started on weekends. Another compared loans per copy across genres to account for collection size.</p></div>
+          <div><h3>Warehouse and analysis</h3><p>The star schema stored one row per completed loan of a physical copy, with member, staff, book, and time dimensions. I wrote eight SQL analyses. One found that nearly 70% of completed loans started on weekends. Another compared loans per copy across genres to account for collection size.</p><p><a class="case-profile-link" href="https://github.com/shajeshmogan/library-data-warehouse" target="_blank" rel="noopener noreferrer">VIEW SQL ON GITHUB ↗</a></p></div>
         </div>
       </div>
     </div>

@@ -272,3 +272,6 @@ body, button, input, a { -webkit-tap-highlight-color: transparent; }
 body.no-motion .hero-copy, body.no-motion .globe-stage, body.no-motion .project-illustration > * {
   transform: none !important; opacity: 1 !important; transition: none !important;
 }
+
+/* Result charts shown as evidence on project cards */
+.project-proof { display: block; width: 100%; height: auto; margin: 18px 0; padding: 10px; border-radius: 10px; background: #fff; }
